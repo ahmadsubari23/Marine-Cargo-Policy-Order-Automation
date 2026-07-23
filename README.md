@@ -68,7 +68,7 @@ The automation uses the following shipment information:
 | Vehicle | Transport Vehicle |
 | Shipment Value | Cargo Value |
 
-![Input Data](images/raw-data.png)
+![Raw Shipment Data](raw-data.png)
 
 ---
 
@@ -87,7 +87,7 @@ Excel logical functions are then used to:
 - Calculate Premium
 - Generate Item Numbers
 
-![Processing](images/order-processing.png)
+![Order Processing](order-processing.png)
 
 ---
 
@@ -101,7 +101,7 @@ The system automatically generates:
 
 The output is ready for entry into the AS400 system.
 
-![Output](images/output.png)
+![System Output](output.png)
 
 ---
 
@@ -166,7 +166,7 @@ The system did not replace AS400 but significantly reduced manual preparation wo
 | Excel Productivity | 15.09 Records / Minute |
 | Productivity Improvement | **87.21%** |
 
-![Performance](images/performance-comparison.png)
+![Performance Comparison](performance-comparison.png)
 
 ---
 
