@@ -107,41 +107,7 @@ The output is ready for entry into the AS400 system.
 
 # Workflow
 
-```text
-Shipment Orders
-
-↓
-
-Excel Automation
-
-↓
-
-Automatic Grouping
-
-↓
-
-Automatic Sum Insured
-
-↓
-
-Automatic Premium
-
-↓
-
-Automatic Item Number
-
-↓
-
-Prepare Policy Transaction Data
-
-↓
-
-AS400
-
-↓
-
-Marine Cargo Policy
-```
+![workflow](workflow.png)
 
 ---
 
