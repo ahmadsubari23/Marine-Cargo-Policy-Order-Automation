@@ -178,17 +178,12 @@ The future system will support data analytics and business intelligence for Mari
 
 # Author
 
-**Ahmad Subari**
+Ahmad Subari
 
-Marine Cargo Surveyor & Adjuster
+Claim Non Motor Car Analys
 
-Bachelor of Marine Transportation Engineering
+LinkedIn: www.linkedin.com/in/ahmadsubari23
 
-Institut Teknologi Sepuluh Nopember (ITS)
+GitHub: https://github.com/ahmadsubari23
 
-Interested in:
-
-- Data Analytics
-- Data Science
-- Marine Insurance
-- Business Intelligence
+Email: ahmad.subari23@gmail.com
