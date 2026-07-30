@@ -176,14 +176,16 @@ The future system will support data analytics and business intelligence for Mari
 
 ---
 
-# Author
+# 👨‍💻 Author
 
-Ahmad Subari
+**Ahmad Subari**
 
-Claim Non Motor Car Analys
+Claims Analyst | Marine Cargo Surveyor | Data Analytics Enthusiast
 
-LinkedIn: www.linkedin.com/in/ahmadsubari23
+- 💼 LinkedIn: https://www.linkedin.com/in/ahmadsubari23
+- 💻 GitHub: https://github.com/ahmadsubari23
+- 📧 Email: ahmad.subari23@gmail.com
 
-GitHub: https://github.com/ahmadsubari23
+---
 
-Email: ahmad.subari23@gmail.com
+⭐ If you found this project interesting, please consider giving it a star!
